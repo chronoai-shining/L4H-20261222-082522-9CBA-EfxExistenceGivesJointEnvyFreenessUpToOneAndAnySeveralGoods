@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3b88c1ccb82ac11d1cbf63f8ffda45536ed13f4635e7fec3f65529c775070936",
-      "source": {
-        "revision": "48502ec8389480df9af11bf823cc683fb675e4d0",
-        "path": "README.md",
-        "sha256": "de7dbcd04dd07c985e0fd08080ec81432fdf47cbaa96ecdb3198bcef99a98763",
-        "authors": [
-          "Georgios Amanatidis",
-          "Anna Korfiati",
-          "Spyridon Matiatos",
-          "Alexandros A. Voudouris"
-        ],
-        "locator": "Page 24, Section 6, Conclusion, third paragraph, second sentence, existence of EFX allocations would settle the question positively",
-        "prior_credit": "Georgios Amanatidis, Anna Korfiati, Spyridon Matiatos and Alexandros A. Voudouris state the implication in Section 6 of the selected edition without proof. It follows from Definition 2.1, since an allocation that is envy-free up to any one good remains so after removing a chosen good of a nonempty bundle, and removing further goods of nonnegative value cannot raise the value of the rest."
-      },
       "reading": {
         "en": {
           "statement": "If every instance with a nonempty finite set $N$ of agents, a finite set $M$ of indivisible goods and nonnegative additive valuations admits an EFX allocation, then for every integer $k\\ge 2$ every such instance admits a complete allocation that is simultaneously EF1 and EF$k$X.",
@@ -38,7 +23,46 @@
           "title": "EFX 分配的存在性蕴含去掉一件物品与去掉任意若干件物品两种近似无嫉妒的同时实现",
           "value": "证明将形式化地记录：可加估值下 EFX 分配存在性的肯定回答会肯定地回答同一段的开放问题，因此该问题的任何反例也将否定可加估值下 EFX 分配的存在性。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "With no goods both notions hold for the empty allocation. Bundles with fewer goods than the removal number are compared after removing all of their goods. Removed goods may have value zero, so the premise uses the stronger of the two common variants of EFX, as the edition does.",
+        "correspondence": {
+          "conclusion": "For every removal number at least two, every such instance has a complete allocation that is both envy-free up to one good and envy-free up to any set of goods of that size or the whole bundle when it is smaller.",
+          "correspondence": "The premise is the existence of an allocation satisfying IsEFkX with removal number one for every instance with a positive number of agents, matching the existence of EFX allocations for additive valuations in Definition 2.1. The conclusion is the same universally quantified statement as the open question of the first sentence. The edition states the implication at the level of existence for all instances, which is what the Lean implication expresses.",
+          "definitions": "allocBundle sends an allocation, given as a map from goods to agents, and an agent to the set of goods mapped to that agent. goodsValue sums the values of a set of goods for one agent. IsEF1 says that for every ordered pair of agents whose second bundle is nonempty, some good of that bundle can be removed so that the first agent values her own bundle at least as much as the rest. IsEFkX with a removal number says the same for every subset of the second bundle whose size is the minimum of the removal number and the bundle size; with removal number one it is envy-freeness up to any one good.",
+          "hypotheses": "Every instance with a positive number of agents, any number of goods and nonnegative real additive valuations has a complete allocation that is envy-free up to any one good in the sense of Definition 2.1.",
+          "reviewer": "site-review-a_mCiRONWp1_6btV1haK5BZbitPN_ZnlMf1uZL2SEqA",
+          "scope": "All instances of indivisible goods with nonnegative additive valuations and at least one agent, and every removal number from two on, as in the model of Section 2 of the edition.",
+          "source_statement": "Page 24, Section 6, Conclusion, third paragraph, second sentence, existence of EFX allocations would settle the question positively: The existence of EFX allocations would settle this question positively"
+        },
+        "dependencies": "Mathlib with file-scope definitions of the bundles of a complete allocation given as a map from goods to agents, the additive value of a set of goods, envy-freeness up to one good, and envy-freeness up to any given number of goods as in Definition 2.1 of the edition.",
+        "domains": "Agents and goods are indexed by finite ranges, the number of agents is positive and the number of goods is any natural number, valuations are nonnegative real numbers per agent and good, and the removal number in the conclusion is any natural number from two on.",
+        "evidence": {
+          "audit_sha256": "5c80521975a92b2aa3cf491f48db942e42f9d7624a0a956c9c2e1107192a548c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1813d2a0e38ab82e4931a3e02b8c97c766e086b46d280bc0edb0357eb0901907"
+        },
+        "nonvacuity": "The premise is not known to be false: Section 1.2 of the edition states that the existence of EFX allocations for additive valuations remains open, while counterexamples are cited only for submodular valuations, and it reports EFX existence for three agents and for at most three distinct additive valuations. The conclusion is the open question of the first sentence, so the implication is a substantive link and not a statement with an impossible premise.",
+        "preparer": "site-publication-48502ec8389480df9af11bf823cc683fb675e4d0",
+        "reviewer": "site-review-a_mCiRONWp1_6btV1haK5BZbitPN_ZnlMf1uZL2SEqA",
+        "source_sha256": "de7dbcd04dd07c985e0fd08080ec81432fdf47cbaa96ecdb3198bcef99a98763",
+        "target_digest": "3b88c1ccb82ac11d1cbf63f8ffda45536ed13f4635e7fec3f65529c775070936"
+      },
+      "source": {
+        "authors": [
+          "Georgios Amanatidis",
+          "Anna Korfiati",
+          "Spyridon Matiatos",
+          "Alexandros A. Voudouris"
+        ],
+        "locator": "Page 24, Section 6, Conclusion, third paragraph, second sentence, existence of EFX allocations would settle the question positively",
+        "path": "README.md",
+        "prior_credit": "Georgios Amanatidis, Anna Korfiati, Spyridon Matiatos and Alexandros A. Voudouris state the implication in Section 6 of the selected edition without proof. It follows from Definition 2.1, since an allocation that is envy-free up to any one good remains so after removing a chosen good of a nonempty bundle, and removing further goods of nonnegative value cannot raise the value of the rest.",
+        "revision": "48502ec8389480df9af11bf823cc683fb675e4d0",
+        "sha256": "de7dbcd04dd07c985e0fd08080ec81432fdf47cbaa96ecdb3198bcef99a98763"
+      },
+      "state": "ready",
+      "target_digest": "3b88c1ccb82ac11d1cbf63f8ffda45536ed13f4635e7fec3f65529c775070936"
     }
   }
 }
