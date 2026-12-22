@@ -9,5 +9,36 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-082522-9CBA-EfxExistenceGivesJointEnvyFreenessUpToOneAndAnySeveralGoods",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3b88c1ccb82ac11d1cbf63f8ffda45536ed13f4635e7fec3f65529c775070936",
+      "source": {
+        "revision": "48502ec8389480df9af11bf823cc683fb675e4d0",
+        "path": "README.md",
+        "sha256": "de7dbcd04dd07c985e0fd08080ec81432fdf47cbaa96ecdb3198bcef99a98763",
+        "authors": [
+          "Georgios Amanatidis",
+          "Anna Korfiati",
+          "Spyridon Matiatos",
+          "Alexandros A. Voudouris"
+        ],
+        "locator": "Page 24, Section 6, Conclusion, third paragraph, second sentence, existence of EFX allocations would settle the question positively",
+        "prior_credit": "Georgios Amanatidis, Anna Korfiati, Spyridon Matiatos and Alexandros A. Voudouris state the implication in Section 6 of the selected edition without proof. It follows from Definition 2.1, since an allocation that is envy-free up to any one good remains so after removing a chosen good of a nonempty bundle, and removing further goods of nonnegative value cannot raise the value of the rest."
+      },
+      "reading": {
+        "en": {
+          "statement": "If every instance with a nonempty finite set $N$ of agents, a finite set $M$ of indivisible goods and nonnegative additive valuations admits an EFX allocation, then for every integer $k\\ge 2$ every such instance admits a complete allocation that is simultaneously EF1 and EF$k$X.",
+          "title": "Existence of EFX allocations would give joint envy-freeness up to one good and up to any several goods",
+          "value": "A proof records formally that a positive answer on the existence of EFX allocations for additive valuations answers the open question of the same paragraph positively, so that any counterexample to that question would also refute the existence of EFX allocations for additive valuations."
+        },
+        "zh": {
+          "statement": "若由非空有限参与者集合 $N$、有限的不可分物品集合 $M$ 与非负可加估值构成的每个实例都存在 EFX 分配，则对每个整数 $k\\ge 2$，每个这样的实例都存在一个同时满足 EF1 与 EF$k$X 的完全分配。",
+          "title": "EFX 分配的存在性蕴含去掉一件物品与去掉任意若干件物品两种近似无嫉妒的同时实现",
+          "value": "证明将形式化地记录：可加估值下 EFX 分配存在性的肯定回答会肯定地回答同一段的开放问题，因此该问题的任何反例也将否定可加估值下 EFX 分配的存在性。"
+        }
+      }
+    }
+  }
 }
