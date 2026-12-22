@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Empty bundles have zero remainder. If the bundle is smaller than the removal count, the minimum convention removes the whole bundle.",
+      "clause": "source-claim",
+      "conclusion": "Given the antecedent, retain its assignment. Choose any good in the other nonempty bundle for the existential test and one in each nonempty removal set for the universal test.",
+      "definitions": "The premise uses the universal one-good removal test, including goods of zero value. The conclusion has both the existential and universal versions.",
+      "dependencies": "Nonnegative additivity implies the remainder after more deletions cannot be more valuable than after the chosen single deletion.",
+      "hypotheses": "The same nonnegative additive valuation assumptions and complete assignment type occur on each side of the implication.",
+      "nonvacuity": "The premise has concrete instances with one agent or empty goods. The statement makes no independent assertion that the universal premise holds.",
+      "quantifiers": "The premise covers every instance. The conclusion separately quantifies every removal count from two and all instances of the same kind.",
+      "scope_and_credit": "The second sentence states this conditional link without a separate proof. The public statements keep its direction and the formal implication does not assume the conclusion.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1813d2a0e38ab82e4931a3e02b8c97c766e086b46d280bc0edb0357eb0901907",
+  "repository": "lean4human/L4H-20261222-082522-9CBA-EfxExistenceGivesJointEnvyFreenessUpToOneAndAnySeveralGoods",
+  "reviewer_operation": "site-review-a_mCiRONWp1_6btV1haK5BZbitPN_ZnlMf1uZL2SEqA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The premise covers every instance. The conclusion separately quantifies every removal count from two and all instances of the same kind. The premise uses the universal one-good removal test, including goods of zero value. The conclusion has both the existential and universal versions. The same nonnegative additive valuation assumptions and complete assignment type occur on each side of the implication. Given the antecedent, retain its assignment. Choose any good in the other nonempty bundle for the existential test and one in each nonempty removal set for the universal test.",
+  "source_digest": "de7dbcd04dd07c985e0fd08080ec81432fdf47cbaa96ecdb3198bcef99a98763",
+  "target_id": "proposition"
+}
